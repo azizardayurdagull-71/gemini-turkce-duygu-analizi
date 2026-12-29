@@ -1,0 +1,14 @@
+# Ortam değişkenleri ve gizli anahtarlar (ASLA repoya eklenmez)
+.env
+
+# Python önbellek ve sanal ortamlar
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# İsteğe bağlı geçici dosyalar
+.DS_Store
+Thumbs.db
